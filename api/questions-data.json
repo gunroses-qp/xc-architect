@@ -1,0 +1,773 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "type": "single",
+      "text": "信创主流厂商智能设备产品在以下哪个应用场景中广泛使用？",
+      "options": ["工业机器人质检", "个人健身追踪", "社交网络推荐", "在线广告投放"],
+      "correctAnswer": "A",
+      "score": 1.5,
+      "category": "信创智能设备",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "text": "大数据概念中，\"4V\"特征不包括以下哪项？",
+      "options": ["大量（Volume）", "高速（Velocity）", "虚拟（Virtual）", "多样（Variety）"],
+      "correctAnswer": "C",
+      "score": 1.5,
+      "category": "大数据",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "text": "大数据关键技术中，用于分布式存储的系统是什么？",
+      "options": ["Excel", "Hadoop", "PowerPoint", "MySQL"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "大数据",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "text": "基于信创平台与大数据技术的适配现状，主要挑战是什么？",
+      "options": ["数据量过小", "硬件兼容性和性能优化", "用户界面设计", "网络带宽不足"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "信创大数据",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "text": "信创主流厂商大数据产品在以下哪个应用场景中典型？",
+      "options": ["智慧城市交通管理", "个人日记记录", "单机游戏", "电子邮件服务"],
+      "correctAnswer": "A",
+      "score": 1.5,
+      "category": "信创大数据",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "text": "移动互联网概念中，其区别于传统互联网的主要特征是什么？",
+      "options": ["固定位置访问", "基于无线网络的移动性", "仅支持语音通信", "无需智能设备"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "移动互联网",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "text": "无线通信关键技术中，5G的核心优势不包括以下哪项？",
+      "options": ["高延迟", "大连接数", "高速率", "低功耗"],
+      "correctAnswer": "A",
+      "score": 1.5,
+      "category": "移动互联网",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "text": "信创主流厂商移动互联网终端设备在以下哪个应用场景中突出？",
+      "options": ["政务移动办公终端", "家用电视", "台式电脑", "传统电话"],
+      "correctAnswer": "A",
+      "score": 1.5,
+      "category": "信创移动终端",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "text": "CPU基本知识中，CPU的主要功能是什么？",
+      "options": ["存储数据", "执行指令和处理数据", "显示图像", "网络传输"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "CPU",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "text": "CPU发展历程中，从单核向多核演变的驱动力是什么？",
+      "options": ["降低功耗", "提高并行处理能力", "减小芯片尺寸", "简化指令集"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "CPU",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "text": "CPU性能衡量指标中，IPC（Instructions Per Cycle）表示什么？",
+      "options": ["每周期执行指令数", "总功耗", "时钟频率", "缓存大小"],
+      "correctAnswer": "A",
+      "score": 1.5,
+      "category": "CPU",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "text": "信创主流厂商CPU的技术架构中，以下哪项是中国自主研发的指令集？",
+      "options": ["x86", "ARM", "RISC-V", "LoongArch"],
+      "correctAnswer": "D",
+      "score": 1.5,
+      "category": "信创CPU",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "text": "终端及服务器基本知识中，服务器的主要作用是什么？",
+      "options": ["个人娱乐", "集中提供网络服务", "移动通信", "图形渲染"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "服务器",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "text": "基于信创平台的终端全栈架构，核心组件不包括以下哪项？",
+      "options": ["操作系统", "数据库", "用户键盘", "中间件"],
+      "correctAnswer": "C",
+      "score": 1.5,
+      "category": "信创终端",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "text": "信创主流厂商终端及服务器产品在以下哪个应用场景中常见？",
+      "options": ["企业级数据中心", "家庭路由器", "智能手机", "数码相机"],
+      "correctAnswer": "A",
+      "score": 1.5,
+      "category": "信创服务器",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "text": "存储基本知识中，RAM（随机存取存储器）的主要特点是什么？",
+      "options": ["永久保存数据", "断电后数据丢失", "只读存储", "低速访问"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "存储",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "text": "数据存储设备发展现状中，SSD相比HDD的优势是什么？",
+      "options": ["更低成本", "更高读写速度", "更大容量", "更易损坏"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "存储",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "text": "常见存储方式中，SAN（存储区域网络）的部署方式适用于什么环境？",
+      "options": ["个人电脑", "高性能企业数据中心", "移动设备", "嵌入式系统"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "存储",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "text": "信创主流厂商存储产品在以下哪个应用场景中典型？",
+      "options": ["政府数据备份系统", "个人相册", "社交媒体缓存", "游戏存档"],
+      "correctAnswer": "A",
+      "score": 1.5,
+      "category": "信创存储",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "text": "操作系统基本知识中，操作系统的核心功能是什么？",
+      "options": ["硬件管理并提供用户接口", "数据加密", "网络路由", "应用软件开发"],
+      "correctAnswer": "A",
+      "score": 1.5,
+      "category": "操作系统",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "text": "如果同一资源在同一时间被分配至两个甚至多个活动，或者共享或关键资源的分配超出了最大可用数量或特定可用时间，在这种情况下，应该( )。",
+      "options": ["赶进度", "使用蒙特卡洛方法", "进行快速跟进", "进行资源平衡"],
+      "correctAnswer": "D",
+      "score": 1.5,
+      "category": "项目管理",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "text": "针对复杂IT项目，下列选项中( )是不正确的。",
+      "options": ["复杂IT项目一般是在需求不十分清晰的情况下开始的，所以需要对项目进行阶段性分解", "通常由专业的咨询公司对需求进行详细的定义", "使用甘特图制定项目的进度计划", "项目需求定义和需求实现通常都是一方完成的"],
+      "correctAnswer": "D",
+      "score": 1.5,
+      "category": "项目管理",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "text": "项目经理发现项目干系人对新项目的期望不高，生产部副主管希望改进制造水平，而财务负责人则期望增加利润。( )能够对期望的项目目标做出最终决定。",
+      "options": ["项目经理", "项目群经理", "项目发起人", "项目客户"],
+      "correctAnswer": "C",
+      "score": 1.5,
+      "category": "项目管理",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "text": "网络与信息化领导小组成立时间是( )。",
+      "options": ["2012年", "2014年", "2016年", "2018年"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "信创政策",
+      "difficulty": "困难",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "text": "您正在确定项目中各个风险的相对优先级。以下哪个( )任务最不可能影响优先顺序。",
+      "options": ["查看假设日志", "审查风险登记册", "研究利益相关者登记册", "创建风险报告"],
+      "correctAnswer": "D",
+      "score": 1.5,
+      "category": "项目管理",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "text": "数字签名首先需要生成消息摘要，然后发送方用自己的私钥对报文摘要进行加密，接收方用发送方的公钥验证真伪。生成消息摘要的目的是防止篡改，对摘要进行加密的目的是（ ）。",
+      "options": ["防止窃听", "防止抵赖", "防止篡改", "防止重放"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "信息安全",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "text": "以下关于梯度下降算法的正确步骤是什么（ ）。\n1) 计算预测值和真实值之间的误差\n2) 迭代跟新，直到找到最佳权重\n3) 把输入传入网络，得到输出值\n4) 初始化随机权重和偏差\n5) 对每一个产生误差的神经元，改变相应的（权重）值以减小误差",
+      "options": ["1, 2, 3, 4, 5", "5, 4, 3, 2, 1", "3, 2, 1, 5, 4", "4, 3, 1, 5, 2"],
+      "correctAnswer": "D",
+      "score": 1.5,
+      "category": "人工智能",
+      "difficulty": "困难",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "text": "若操作系统文件管理程序正在将修改后的（ ）文件写回磁盘时系统发生崩溃，对系统的影响相对较大。",
+      "options": ["用户数据", "用户程序", "系统目录", "空闲块管理"],
+      "correctAnswer": "C",
+      "score": 1.5,
+      "category": "操作系统",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "text": "以下哪项不是机器学习技术（ ）。",
+      "options": ["强化学习", "逻辑推理", "弱监督学习", "多示例学习"],
+      "correctAnswer": "B",
+      "score": 1.5,
+      "category": "人工智能",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "text": "下列不属于无线网络安全技术或协议的是（ ）。",
+      "options": ["WEP", "WPA", "SCSI", "802.11i"],
+      "correctAnswer": "C",
+      "score": 1.5,
+      "category": "信息安全",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "type": "multi",
+      "text": "基于信创平台的云计算全栈架构中，下列哪些组件是典型的？",
+      "options": ["国产CPU", "国产操作系统", "国产数据库", "进口网络设备"],
+      "correctAnswer": ["A", "B", "C"],
+      "score": 2,
+      "category": "信创云计算",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "type": "multi",
+      "text": "物联网技术概念的核心特征包括下列哪些？",
+      "options": ["仅限于家用设备", "以互联网为基础", "自动识别和信息传感", "物物相连"],
+      "correctAnswer": ["B", "C", "D"],
+      "score": 2,
+      "category": "物联网",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "type": "multi",
+      "text": "物联网的关键技术中，下列哪些是重要的？",
+      "options": ["传感器技术", "RFID技术", "无线通信技术", "机械传动技术"],
+      "correctAnswer": ["A", "B", "C"],
+      "score": 2,
+      "category": "物联网",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "type": "multi",
+      "text": "在信创物联网操作系统中，下列哪些是常见的国产操作系统？",
+      "options": ["华为LiteOS", "阿里云AliOS Things", "谷歌Android Things", "微软Windows IoT"],
+      "correctAnswer": ["A", "B"],
+      "score": 2,
+      "category": "信创物联网",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "type": "multi",
+      "text": "人工智能的基本概念涵盖下列哪些方面？",
+      "options": ["模拟人类智能", "机器学习", "自主决策", "仅限于机器人技术"],
+      "correctAnswer": ["A", "B", "C"],
+      "score": 2,
+      "category": "人工智能",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "type": "multi",
+      "text": "在人工智能发展情况及研究成果中，下列哪些是中国信创领域的代表性成果？",
+      "options": ["OpenAI GPT", "阿里巴巴城市大脑", "谷歌TensorFlow", "百度深度学习平台PaddlePaddle"],
+      "correctAnswer": ["B", "D"],
+      "score": 2,
+      "category": "信创人工智能",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "type": "multi",
+      "text": "人工智能的关键技术包括下列哪些？",
+      "options": ["机器学习", "自然语言处理", "计算机视觉", "区块链技术"],
+      "correctAnswer": ["A", "B", "C"],
+      "score": 2,
+      "category": "人工智能",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "type": "multi",
+      "text": "下列哪些是信创主流厂商的智能设备产品及其应用场景？",
+      "options": ["华为Atlas AI服务器用于数据中心", "苹果Siri用于智能手机", "科大讯飞智能语音助手用于教育", "特斯拉自动驾驶用于汽车"],
+      "correctAnswer": ["A", "C"],
+      "score": 2,
+      "category": "信创智能设备",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "type": "multi",
+      "text": "大数据的基本特征通常包括下列哪些？",
+      "options": ["Visualization（可视化）", "Velocity（高速）", "Variety（多样）", "Volume（大量）"],
+      "correctAnswer": ["B", "C", "D"],
+      "score": 2,
+      "category": "大数据",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "type": "multi",
+      "text": "大数据处理的关键技术包括下列哪些？",
+      "options": ["分布式存储", "MapReduce编程模型", "实时流处理", "关系数据库"],
+      "correctAnswer": ["A", "B", "C"],
+      "score": 2,
+      "category": "大数据",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "type": "multi",
+      "text": "麒麟软件的旗下品牌包括（ ）。",
+      "options": ["中标麒麟", "银河麒麟", "星空麒麟", "中国长城"],
+      "correctAnswer": ["A", "B"],
+      "score": 2,
+      "category": "信创操作系统",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "type": "multi",
+      "text": "政府采购可以采用以下（ ）种方式。",
+      "options": ["公开招标", "邀请招标", "竞争性谈判", "单一来源采购"],
+      "correctAnswer": ["A", "B", "C", "D"],
+      "score": 2,
+      "category": "政府采购",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "type": "multi",
+      "text": "制定信创产品安全性测试标准的目的是（ ）。",
+      "options": ["以测促用", "以测促改", "以测促防"],
+      "correctAnswer": ["A", "B", "C"],
+      "score": 2,
+      "category": "信创安全",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "type": "multi",
+      "text": "软件集成测试将已通过单元测试的模块集成在一起，主要测试模块之间的协作性。从组装策略而言，可以分为（ ）。",
+      "options": ["批量式组装", "一次性组装", "增量式组装", "混合式组装"],
+      "correctAnswer": ["B", "C"],
+      "score": 2,
+      "category": "软件测试",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "type": "multi",
+      "text": "架构描述语言(Architecture Description Language，ADL）是一种为明确说明软件系统的概念架构和对这些概念架构建模提供功能的语言。ADL主要组成部分包括（ ）。",
+      "options": ["组件", "组件接口", "连接件", "架构配置"],
+      "correctAnswer": ["A", "B", "C", "D"],
+      "score": 2,
+      "category": "软件架构",
+      "difficulty": "困难",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "type": "judge",
+      "text": "标准化工作的原则包括\"统一性\"，即不同标准之间必须完全一致。",
+      "correctAnswer": false,
+      "score": 1,
+      "category": "标准化",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "type": "judge",
+      "text": "我国法律体系中，行政法规的法律效力高于地方性法规。",
+      "correctAnswer": true,
+      "score": 1,
+      "category": "法律法规",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "type": "judge",
+      "text": "信创产业中\"去IOE\"指替代IBM服务器、Oracle数据库和EMC存储设备，该浪潮始于2010年。",
+      "correctAnswer": true,
+      "score": 1,
+      "category": "信创产业",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "type": "judge",
+      "text": "信创建设标准规范中的\"基础标准\"包括术语定义、符号规范等通用性标准。",
+      "correctAnswer": true,
+      "score": 1,
+      "category": "信创标准",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "type": "judge",
+      "text": "诉讼时效中断后，重新计算的时效期间与原时效期间相同。",
+      "correctAnswer": true,
+      "score": 1,
+      "category": "法律法规",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "type": "judge",
+      "text": "信创产业链生态建设仅需关注硬件兼容性，软件适配可忽略。",
+      "correctAnswer": false,
+      "score": 1,
+      "category": "信创生态",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "type": "judge",
+      "text": "《信息安全技术 网络安全等级保护基本要求》（GB/T 22239）属于强制性国家标准。",
+      "correctAnswer": false,
+      "score": 1,
+      "category": "信息安全标准",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "type": "judge",
+      "text": "信创产业推广的\"8大行业\"包括教育、医疗、电信等领域，但能源行业不包含在内。",
+      "correctAnswer": false,
+      "score": 1,
+      "category": "信创产业",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "type": "judge",
+      "text": "标准化的主要形式包括简化、统一化、系列化、通用化和组合化。",
+      "correctAnswer": true,
+      "score": 1,
+      "category": "标准化",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "type": "judge",
+      "text": "法律体系中的\"部门规章\"由国务院各部委制定，其法律效力高于地方政府规章。",
+      "correctAnswer": true,
+      "score": 1,
+      "category": "法律法规",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "type": "judge",
+      "text": "制定信创产品安全性测试标准的目的是\"以测促防\"。",
+      "correctAnswer": true,
+      "score": 1,
+      "category": "信创安全",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "type": "judge",
+      "text": "服务型领导授权团队的方式包括\"独裁决策\"。",
+      "correctAnswer": false,
+      "score": 1,
+      "category": "项目管理",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "type": "judge",
+      "text": "网页恶意代码通常利用拒绝服务攻击来实现植入并进行攻击（ ）。",
+      "correctAnswer": false,
+      "score": 1,
+      "category": "信息安全",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "type": "judge",
+      "text": "\"每个阶段产生的结果作为下一个阶段的输入\"是典型的数据流架构风格的特点（ ）。",
+      "correctAnswer": true,
+      "score": 1,
+      "category": "软件架构",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "type": "judge",
+      "text": "信创政务产品安全漏洞专业库(\"CNXCVD\")的建设和运营单位国家工业信息安全发展研究中心（ ）。",
+      "correctAnswer": true,
+      "score": 1,
+      "category": "信创安全",
+      "difficulty": "困难",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "type": "fill",
+      "text": "物联网的英文缩写是（）。",
+      "correctAnswer": "IoT",
+      "score": 1,
+      "category": "物联网",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "type": "fill",
+      "text": "物联网关键技术包括传感器网络和（）通信。",
+      "correctAnswer": "无线",
+      "score": 1,
+      "category": "物联网",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "type": "fill",
+      "text": "信创物联网操作系统如华为（）OS用于智能家居。",
+      "correctAnswer": "Lite",
+      "score": 1,
+      "category": "信创物联网",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "type": "fill",
+      "text": "人工智能的核心是模拟人类（）。",
+      "correctAnswer": "智能",
+      "score": 1,
+      "category": "人工智能",
+      "difficulty": "简单",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "type": "fill",
+      "text": "人工智能关键技术中，机器学习依赖（）网络。",
+      "correctAnswer": "神经",
+      "score": 1,
+      "category": "人工智能",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "type": "fill",
+      "text": "信创AI芯片昇腾系列主要优化（）计算场景性能。",
+      "correctAnswer": "推理",
+      "score": 1,
+      "category": "信创人工智能",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "type": "fill",
+      "text": "大数据的4V特征包括Volume、Velocity、Variety和（）。",
+      "correctAnswer": "Veracity",
+      "score": 1,
+      "category": "大数据",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "type": "fill",
+      "text": "大数据处理框架Hadoop的核心组件包括HDFS和（）。",
+      "correctAnswer": "MapReduce",
+      "score": 1,
+      "category": "大数据",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "type": "fill",
+      "text": "基于信创平台的大数据适配需优化ARM架构的（）兼容性。",
+      "correctAnswer": "硬件",
+      "score": 1,
+      "category": "信创大数据",
+      "difficulty": "中等",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "type": "fill",
+      "text": "移动互联网的基础是（）通信技术。",
+      "correctAnswer": "无线",
+      "score": 1,
+      "category": "移动互联网",
+      "difficulty": "简单",
+      "explanation": ""
+    }
+  ],
+  "summary": {
+    "totalQuestions": 70,
+    "totalScore": 100,
+    "singleChoice": {
+      "count": 30,
+      "scorePerQuestion": 1.5,
+      "totalScore": 45
+    },
+    "multipleChoice": {
+      "count": 15,
+      "scorePerQuestion": 2,
+      "totalScore": 30
+    },
+    "judgment": {
+      "count": 15,
+      "scorePerQuestion": 1,
+      "totalScore": 15
+    },
+    "fillBlank": {
+      "count": 10,
+      "scorePerQuestion": 1,
+      "totalScore": 10
+    }
+  }
+}

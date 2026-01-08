@@ -1,0 +1,34 @@
+﻿{
+  "name": "信创系统架构测试系统",
+  "version": "1.0.0",
+  "description": "信创系统架构基础知识在线测试平台",
+  "main": "public/index.html",
+  "scripts": {
+    "start": "vercel dev",
+    "dev": "vercel dev",
+    "deploy": "vercel --prod",
+    "preview": "vercel preview"
+  },
+  "keywords": [
+    "信创",
+    "系统架构",
+    "在线测试",
+    "考试系统",
+    "Vercel"
+  ],
+  "author": "信创教育平台",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/xinc-test-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/xinc-test-system/issues"
+  },
+  "homepage": "https://xinc-test.vercel.app"
+}

@@ -1,0 +1,207 @@
+﻿
+## 2. `public/index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>信创系统架构基础知识测试</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-laptop-code"></i> 信创系统架构基础知识在线测试</h1>
+            <div class="exam-info">
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <span>建议时间: 60分钟</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>总分: 100分</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-book"></i>
+                    <span>题数: 70题</span>
+                </div>
+            </div>
+            <div class="exam-types">
+                <span class="type-tag"><i class="fas fa-circle"></i> 单选题: 30题 × 1.5分 = 45分</span>
+                <span class="type-tag"><i class="fas fa-check-double"></i> 多选题: 15题 × 2分 = 30分</span>
+                <span class="type-tag"><i class="fas fa-balance-scale"></i> 判断题: 15题 × 1分 = 15分</span>
+                <span class="type-tag"><i class="fas fa-edit"></i> 填空题: 10题 × 1分 = 10分</span>
+            </div>
+        </header>
+
+        <div class="content">
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h3><i class="fas fa-list-ol"></i> 题目导航</h3>
+                    <div class="question-nav">
+                        <div class="nav-section">
+                            <h4>单选题 (45分)</h4>
+                            <div class="nav-buttons" id="single-buttons"></div>
+                        </div>
+                        <div class="nav-section">
+                            <h4>多选题 (30分)</h4>
+                            <div class="nav-buttons" id="multi-buttons"></div>
+                        </div>
+                        <div class="nav-section">
+                            <h4>判断题 (15分)</h4>
+                            <div class="nav-buttons" id="judge-buttons"></div>
+                        </div>
+                        <div class="nav-section">
+                            <h4>填空题 (10分)</h4>
+                            <div class="nav-buttons" id="fill-buttons"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-section progress-section">
+                    <h3><i class="fas fa-chart-bar"></i> 答题进度</h3>
+                    <div class="progress-container">
+                        <div class="progress-item">
+                            <span>单选题</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="single-progress"></div>
+                            </div>
+                            <span id="single-count">0/30</span>
+                        </div>
+                        <div class="progress-item">
+                            <span>多选题</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="multi-progress"></div>
+                            </div>
+                            <span id="multi-count">0/15</span>
+                        </div>
+                        <div class="progress-item">
+                            <span>判断题</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="judge-progress"></div>
+                            </div>
+                            <span id="judge-count">0/15</span>
+                        </div>
+                        <div class="progress-item">
+                            <span>填空题</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="fill-progress"></div>
+                            </div>
+                            <span id="fill-count">0/10</span>
+                        </div>
+                    </div>
+                    <div class="total-progress">
+                        <span>总进度</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="total-progress"></div>
+                        </div>
+                        <span id="total-count">0/70</span>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3><i class="fas fa-stopwatch"></i> 考试时间</h3>
+                    <div class="timer" id="timer">60:00</div>
+                    <div class="timer-controls">
+                        <button class="btn btn-secondary" id="reset-timer">
+                            <i class="fas fa-redo"></i> 重置时间
+                        </button>
+                        <button class="btn btn-secondary" id="pause-timer">
+                            <i class="fas fa-pause"></i> 暂停
+                        </button>
+                    </div>
+                </div>
+
+                <div class="sidebar-section instructions">
+                    <h3><i class="fas fa-info-circle"></i> 考试说明</h3>
+                    <ul class="instruction-list">
+                        <li>总分为100分，60分及格</li>
+                        <li>单选题：每题1.5分，共45分</li>
+                        <li>多选题：每题2分，共30分</li>
+                        <li>判断题：每题1分，共15分</li>
+                        <li>填空题：每题1分，共10分</li>
+                        <li>点击题目序号可快速跳转</li>
+                        <li>绿色按钮表示已答题</li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <div class="question-container" id="question-container">
+                    <div class="loading">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>正在加载题目...</p>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button class="btn btn-secondary" id="prev-btn">
+                        <i class="fas fa-arrow-left"></i> 上一题
+                    </button>
+                    <div class="page-info">
+                        <span id="current-page">1</span> / <span id="total-pages">70</span>
+                    </div>
+                    <button class="btn btn-secondary" id="next-btn">
+                        下一题 <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-primary" id="submit-btn">
+                        <i class="fas fa-paper-plane"></i> 提交答案
+                    </button>
+                </div>
+            </main>
+        </div>
+
+        <div class="modal" id="result-modal">
+            <div class="modal-content">
+                <h2><i class="fas fa-chart-line"></i> 测试结果</h2>
+                <div class="score-display">
+                    <div class="score-circle">
+                        <span id="final-score">0</span>
+                        <small>总分</small>
+                    </div>
+                    <div class="score-details">
+                        <div class="score-item">
+                            <span class="score-label">单选题:</span>
+                            <span class="score-value" id="single-score">0/45</span>
+                        </div>
+                        <div class="score-item">
+                            <span class="score-label">多选题:</span>
+                            <span class="score-value" id="multi-score">0/30</span>
+                        </div>
+                        <div class="score-item">
+                            <span class="score-label">判断题:</span>
+                            <span class="score-value" id="judge-score">0/15</span>
+                        </div>
+                        <div class="score-item">
+                            <span class="score-label">填空题:</span>
+                            <span class="score-value" id="fill-score">0/10</span>
+                        </div>
+                        <div class="score-item total">
+                            <span class="score-label">总计:</span>
+                            <span class="score-value" id="total-score">0/100</span>
+                        </div>
+                        <div class="score-status" id="score-status">
+                            <i class="fas fa-times-circle"></i>
+                            <span>不及格</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-buttons">
+                    <button class="btn btn-secondary" id="review-btn">
+                        <i class="fas fa-eye"></i> 查看错题
+                    </button>
+                    <button class="btn btn-primary" id="restart-btn">
+                        <i class="fas fa-sync-alt"></i> 重新测试
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
